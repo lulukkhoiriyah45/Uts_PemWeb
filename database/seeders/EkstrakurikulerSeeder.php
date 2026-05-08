@@ -19,7 +19,6 @@ class EkstrakurikulerSeeder extends Seeder
         'hari_latihan' => 'Senin',
         'status_keaktifan' => 'Sangat Aktif 🔥'
     ]);
-    // Tambahkan data lucu lainnya sesuai permintaan Anda
 }
     }
 
